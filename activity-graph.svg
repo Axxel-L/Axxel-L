@@ -341,12 +341,12 @@
 <rect x="1130.8982035928145" y="290" width="2.2335329341317367" height="0" class="bar-empty"/>
 <rect x="1134.1317365269463" y="288.0" width="2.2335329341317367" height="2.0" class="bar-green"/>
 <rect x="1137.365269461078" y="130.0" width="2.2335329341317367" height="160.0" class="bar-green"/>
-<rect x="1140.5988023952095" y="222.0" width="2.2335329341317367" height="68.0" class="bar-green"/>
-<rect x="1143.8323353293413" y="206.0" width="2.2335329341317367" height="84.0" class="bar-green"/>
+<rect x="1140.5988023952095" y="162.0" width="2.2335329341317367" height="128.0" class="bar-green"/>
+<rect x="1143.8323353293413" y="168.0" width="2.2335329341317367" height="122.0" class="bar-green"/>
 <rect x="1147.065868263473" y="242.0" width="2.2335329341317367" height="48.0" class="bar-green"/>
-<rect x="1150.2994011976048" y="290" width="2.2335329341317367" height="0" class="bar-empty"/>
-<rect x="1153.5329341317365" y="278.0" width="2.2335329341317367" height="12.0" class="bar-green"/>
-<rect x="1156.7664670658683" y="290" width="2.2335329341317367" height="0" class="bar-empty"/>
+<rect x="1150.2994011976048" y="284.0" width="2.2335329341317367" height="6.0" class="bar-green"/>
+<rect x="1153.5329341317365" y="276.0" width="2.2335329341317367" height="14.0" class="bar-green"/>
+<rect x="1156.7664670658683" y="216.0" width="2.2335329341317367" height="74.0" class="bar-green"/>
 <line x1="80" y1="290" x2="1160" y2="290" class="axe-line"/>
 <text x="600.0" y="28" text-anchor="middle" class="title">📈 Activité &amp; Contributions GitHub (2026)</text>
 <text x="80.0" y="310" text-anchor="middle">Jan</text>
