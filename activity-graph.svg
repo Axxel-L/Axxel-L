@@ -368,8 +368,8 @@
 <rect x="1144.8739495798318" y="230.0" width="2.0252100840336134" height="60.0" class="bar-green"/>
 <rect x="1147.8991596638655" y="180.0" width="2.0252100840336134" height="110.0" class="bar-green"/>
 <rect x="1150.9243697478992" y="290" width="2.0252100840336134" height="0" class="bar-empty"/>
-<rect x="1153.9495798319329" y="282.0" width="2.0252100840336134" height="8.0" class="bar-green"/>
-<rect x="1156.9747899159663" y="282.0" width="2.0252100840336134" height="8.0" class="bar-green"/>
+<rect x="1153.9495798319329" y="256.0" width="2.0252100840336134" height="34.0" class="bar-green"/>
+<rect x="1156.9747899159663" y="276.0" width="2.0252100840336134" height="14.0" class="bar-green"/>
 <line x1="80" y1="290" x2="1160" y2="290" class="axe-line"/>
 <text x="600.0" y="28" text-anchor="middle" class="title">📈 Activité &amp; Contributions GitHub (2026)</text>
 <text x="80.0" y="310" text-anchor="middle">Jan</text>
