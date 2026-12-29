@@ -369,13 +369,13 @@
 <rect x="1130.2479338842975" y="180.0" width="1.9752066115702478" height="110.0" class="bar-green"/>
 <rect x="1133.2231404958677" y="290" width="1.9752066115702478" height="0" class="bar-empty"/>
 <rect x="1136.198347107438" y="256.0" width="1.9752066115702478" height="34.0" class="bar-green"/>
-<rect x="1139.1735537190082" y="276.0" width="1.9752066115702478" height="14.0" class="bar-green"/>
-<rect x="1142.1487603305784" y="290" width="1.9752066115702478" height="0" class="bar-empty"/>
-<rect x="1145.1239669421486" y="274.0" width="1.9752066115702478" height="16.0" class="bar-green"/>
-<rect x="1148.0991735537189" y="236.0" width="1.9752066115702478" height="54.0" class="bar-green"/>
-<rect x="1151.0743801652893" y="192.0" width="1.9752066115702478" height="98.0" class="bar-green"/>
-<rect x="1154.0495867768595" y="290" width="1.9752066115702478" height="0" class="bar-empty"/>
-<rect x="1157.0247933884298" y="290" width="1.9752066115702478" height="0" class="bar-empty"/>
+<rect x="1139.1735537190082" y="264.0" width="1.9752066115702478" height="26.0" class="bar-green"/>
+<rect x="1142.1487603305784" y="224.0" width="1.9752066115702478" height="66.0" class="bar-green"/>
+<rect x="1145.1239669421486" y="260.0" width="1.9752066115702478" height="30.0" class="bar-green"/>
+<rect x="1148.0991735537189" y="230.0" width="1.9752066115702478" height="60.0" class="bar-green"/>
+<rect x="1151.0743801652893" y="160.0" width="1.9752066115702478" height="130.0" class="bar-green"/>
+<rect x="1154.0495867768595" y="266.0" width="1.9752066115702478" height="24.0" class="bar-green"/>
+<rect x="1157.0247933884298" y="172.0" width="1.9752066115702478" height="118.0" class="bar-green"/>
 <line x1="80" y1="290" x2="1160" y2="290" class="axe-line"/>
 <text x="600.0" y="28" text-anchor="middle" class="title">📈 Activité &amp; Contributions GitHub (2026)</text>
 <text x="80.0" y="310" text-anchor="middle">Jan</text>
