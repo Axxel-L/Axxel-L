@@ -377,7 +377,7 @@
 <rect x="1148.1643835616437" y="242.0" width="1.958904109589041" height="48.0" class="bar-green"/>
 <rect x="1151.123287671233" y="68.0" width="1.958904109589041" height="222.0" class="bar-green"/>
 <rect x="1154.0821917808219" y="104.0" width="1.958904109589041" height="186.0" class="bar-green"/>
-<rect x="1157.0410958904108" y="282.0" width="1.958904109589041" height="8.0" class="bar-green"/>
+<rect x="1157.0410958904108" y="252.0" width="1.958904109589041" height="38.0" class="bar-green"/>
 <line x1="80" y1="290" x2="1160" y2="290" class="axe-line"/>
 <text x="600.0" y="28" text-anchor="middle" class="title">📈 Activité &amp; Contributions GitHub (2026)</text>
 <text x="80.0" y="310" text-anchor="middle">Jan</text>
